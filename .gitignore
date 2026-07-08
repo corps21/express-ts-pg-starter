@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# pnpm
+.pnpm-store/
+
+# Turbo (if used later)
+.turbo/
+
+# ESLint cache
+.eslintcache
+
+# Prettier cache
+.prettier-cache/
+
+# Drizzle ORM
+drizzle/*.sqlite
+drizzle/*.db
+drizzle/*.db-journal
+
+# SQLite databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Generated migration metadata (optional)
+# Keep this ignored only if migrations are generated elsewhere.
+# drizzle/meta/
